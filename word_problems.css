@@ -1,0 +1,24 @@
+.word-main {
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+#chapter {
+  max-width: 100%;
+}
+
+#word-score:empty {
+  display: none;
+}
+
+.word-usage {
+  padding: 8px 12px;
+  border-left: 3px solid #4774a3;
+  background: #edf4fc;
+}
+
+@media print {
+  .word-main {
+    max-width: none;
+  }
+}

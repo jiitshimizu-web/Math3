@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>基礎数学Ⅰ 文章問題 150問</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="word_problems.css" />
+    <script defer src="lessons.js"></script>
+    <script defer src="word_problems_bank.js"></script>
+    <script defer src="word_problems.js"></script>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>基礎数学Ⅰ 文章問題</h1>
+        <p>第1〜15章・各10問</p>
+      </div>
+      <a class="btn secondary no-print" href="index.html">通常の演習に戻る</a>
+    </header>
+    <main class="word-main">
+      <section class="card no-print">
+        <label for="chapter">章を選ぶ</label>
+        <select id="chapter"></select>
+        <p>答えは単位を付けずに入力してください。問題文に入力形式の指定があるときは、その形式に従ってください。</p>
+        <p>分数は <code>3/4</code>、文字式は <code>4x+3</code> のように、文字の項を先にして入力してください。</p>
+        <button class="btn" id="grade-chapter" type="button">10問をまとめて採点</button>
+        <button class="btn secondary" id="print-questions" type="button">問題を印刷</button>
+        <button class="btn secondary" id="print-solutions" type="button">問題と解説を印刷</button>
+        <p id="word-score" role="status"></p>
+      </section>
+      <section class="card" aria-labelledby="chapter-title">
+        <h2 id="chapter-title"></h2>
+        <div id="word-questions"></div>
+      </section>
+    </main>
+    <footer>© 2026 Yoshihiro Shimizu | Produced by Yoshihiro Shimizu</footer>
+  </body>
+</html>
